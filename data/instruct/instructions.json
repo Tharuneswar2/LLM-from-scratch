@@ -1,0 +1,18 @@
+[
+  {
+    "instruction": "What is artificial intelligence?",
+    "response": "Artificial intelligence is a field of computer science focused on building systems that can perform tasks requiring human intelligence."
+  },
+  {
+    "instruction": "Explain supervised learning.",
+    "response": "Supervised learning is a machine learning approach where a model is trained on labeled input-output pairs."
+  },
+  {
+    "instruction": "What is a neural network?",
+    "response": "A neural network is a computational model inspired by the human brain, consisting of layers of interconnected neurons."
+  },
+  {
+    "instruction": "Write a Python function to add two numbers.",
+    "response": "```python\ndef add(a, b):\n    return a + b\n```"
+  }
+]
